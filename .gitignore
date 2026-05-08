@@ -1,0 +1,27 @@
+# --- Course data (redistribution restricted) ---
+audio/
+audio_features/
+labels/
+16000/
+
+# --- Generated / large CSVs ---
+ground_truth.csv
+baseline_zero.csv
+
+# --- JSON splits (often regenerated; keep if small and useful) ---
+# train.json
+# valid.json
+# test.json
+# train_mlpc10.json
+# valid_mlpc10.json
+# test_mlpc10.json
+
+# --- Python / Jupyter ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.venv/
+
+# --- macOS ---
+.DS_Store
